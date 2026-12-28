@@ -102,8 +102,14 @@ fn example_2_validation_features() {
     // Create a gate with explicit unitarity tolerance
     let hadamard = CustomGateBuilder::new("H")
         .matrix_2x2([
-            [Complex64::new(1.0 / SQRT_2, 0.0), Complex64::new(1.0 / SQRT_2, 0.0)],
-            [Complex64::new(1.0 / SQRT_2, 0.0), Complex64::new(-1.0 / SQRT_2, 0.0)],
+            [
+                Complex64::new(1.0 / SQRT_2, 0.0),
+                Complex64::new(1.0 / SQRT_2, 0.0),
+            ],
+            [
+                Complex64::new(1.0 / SQRT_2, 0.0),
+                Complex64::new(-1.0 / SQRT_2, 0.0),
+            ],
         ])
         .tolerance(1e-12) // Strict tolerance
         .description("Hadamard with strict validation")

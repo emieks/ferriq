@@ -1030,7 +1030,7 @@ mod tests {
     fn test_patience() {
         let config = MonitorConfig::default()
             .with_patience(3)
-            .with_energy_tolerance(1e-10)  // Set very low to avoid false convergence
+            .with_energy_tolerance(1e-10) // Set very low to avoid false convergence
             .with_gradient_tolerance(1e-10); // Set very low to avoid false convergence
 
         let mut monitor = ConvergenceMonitor::new(config);
